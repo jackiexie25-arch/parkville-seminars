@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:29:13.454935Z",
-  "total": 10,
+  "generated_at": "2026-12-01T09:45:59.750130Z",
+  "total": 9,
   "seminars": [
-    {
-      "id": "c665b2748410",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Dr Yi (David) Ju – Olivia Newton-John Cancer Research Institute",
-      "date": "2026-12-01",
-      "time": "13:00",
-      "speaker": "Dr Yi (David) Ju",
-      "affiliation": "Olivia Newton-John Cancer Research Institute",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/dr-yi-david-ju-olivia-newton-john-cancer-research-institute/",
-      "online": true,
-      "scraped_at": "2026-11-30T02:27:52.430051Z"
-    },
     {
       "id": "61414ebc5431",
       "institution": "WEHI",
@@ -30,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-rashmi-agrata-ubiquitin-signalling-centre/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:52.724498Z"
+      "scraped_at": "2026-12-01T09:44:43.156080Z"
     },
     {
       "id": "9f4ded12bee5",
@@ -45,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-angelika-harbauer-mpi-fur-biologische-intelligenz-and-technical-university-munich-tum/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:53.374583Z"
+      "scraped_at": "2026-12-01T09:44:43.396568Z"
     },
     {
       "id": "5389f642f30a",
@@ -60,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/changqing-wang-technology-sciences-division/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:53.960675Z"
+      "scraped_at": "2026-12-01T09:44:43.935832Z"
     },
     {
       "id": "b5de38843456",
@@ -75,7 +60,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-kalle-gehring-mcgill-university/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:54.593677Z"
+      "scraped_at": "2026-12-01T09:44:44.158569Z"
     },
     {
       "id": "5bbd09e10f97",
@@ -90,7 +75,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dhanya-lakshmi-narayanan-hudson-institute-of-medical-research/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:55.520525Z"
+      "scraped_at": "2026-12-01T09:44:44.380561Z"
     },
     {
       "id": "d4d4b728f208",
@@ -105,7 +90,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/david-vincent-romero-immunity-division/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:56.399961Z"
+      "scraped_at": "2026-12-01T09:44:44.614938Z"
     },
     {
       "id": "caf70045d7ef",
@@ -120,7 +105,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:57.273794Z"
+      "scraped_at": "2026-12-01T09:44:45.128493Z"
     },
     {
       "id": "0149ccf90cd1",
@@ -135,7 +120,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:58.077877Z"
+      "scraped_at": "2026-12-01T09:44:45.350055Z"
     },
     {
       "id": "0a015a94250a",
@@ -150,7 +135,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-11-30T02:27:58.878019Z"
+      "scraped_at": "2026-12-01T09:44:45.861743Z"
     }
   ]
 }
