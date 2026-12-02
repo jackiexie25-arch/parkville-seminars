@@ -1,52 +1,7 @@
 {
-  "generated_at": "2026-12-01T09:45:59.750130Z",
-  "total": 9,
+  "generated_at": "2026-12-02T16:36:47.691936Z",
+  "total": 6,
   "seminars": [
-    {
-      "id": "61414ebc5431",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Dr Rashmi Agrata – Ubiquitin Signalling Centre",
-      "date": "2026-12-02",
-      "time": "13:00",
-      "speaker": "Dr Rashmi Agrata",
-      "affiliation": "Ubiquitin Signalling Centre",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/dr-rashmi-agrata-ubiquitin-signalling-centre/",
-      "online": true,
-      "scraped_at": "2026-12-01T09:44:43.156080Z"
-    },
-    {
-      "id": "9f4ded12bee5",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Professor Angelika Harbauer – MPI für Biologische Intelligenz and Technical University Munich (TUM)",
-      "date": "2026-12-03",
-      "time": "09:30",
-      "speaker": "Professor Angelika Harbauer",
-      "affiliation": "MPI für Biologische Intelligenz and Technical University Munich (TUM)",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/professor-angelika-harbauer-mpi-fur-biologische-intelligenz-and-technical-university-munich-tum/",
-      "online": true,
-      "scraped_at": "2026-12-01T09:44:43.396568Z"
-    },
-    {
-      "id": "5389f642f30a",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Changqing Wang – Technology Sciences division",
-      "date": "2026-12-03",
-      "time": "11:00",
-      "speaker": "Changqing Wang",
-      "affiliation": "Technology Sciences division",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/changqing-wang-technology-sciences-division/",
-      "online": true,
-      "scraped_at": "2026-12-01T09:44:43.935832Z"
-    },
     {
       "id": "b5de38843456",
       "institution": "WEHI",
@@ -60,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-kalle-gehring-mcgill-university/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:44.158569Z"
+      "scraped_at": "2026-12-02T16:35:30.093560Z"
     },
     {
       "id": "5bbd09e10f97",
@@ -75,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dhanya-lakshmi-narayanan-hudson-institute-of-medical-research/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:44.380561Z"
+      "scraped_at": "2026-12-02T16:35:30.389872Z"
     },
     {
       "id": "d4d4b728f208",
@@ -90,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/david-vincent-romero-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:44.614938Z"
+      "scraped_at": "2026-12-02T16:35:30.700869Z"
     },
     {
       "id": "caf70045d7ef",
@@ -105,7 +60,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:45.128493Z"
+      "scraped_at": "2026-12-02T16:35:30.987248Z"
     },
     {
       "id": "0149ccf90cd1",
@@ -120,7 +75,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:45.350055Z"
+      "scraped_at": "2026-12-02T16:35:31.277734Z"
     },
     {
       "id": "0a015a94250a",
@@ -135,7 +90,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-01T09:44:45.861743Z"
+      "scraped_at": "2026-12-02T16:35:31.842645Z"
     }
   ]
 }
