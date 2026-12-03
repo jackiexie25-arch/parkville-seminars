@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-02T16:36:47.691936Z",
-  "total": 6,
+  "generated_at": "2026-12-03T20:53:27.406100Z",
+  "total": 5,
   "seminars": [
-    {
-      "id": "b5de38843456",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Professor Kalle Gehring – McGill University",
-      "date": "2026-12-04",
-      "time": "09:30",
-      "speaker": "Professor Kalle Gehring",
-      "affiliation": "McGill University",
-      "location": "L7W Seminar Room",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/professor-kalle-gehring-mcgill-university/",
-      "online": true,
-      "scraped_at": "2026-12-02T16:35:30.093560Z"
-    },
-    {
-      "id": "5bbd09e10f97",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Dhanya Lakshmi Narayanan – Hudson Institute of Medical Research",
-      "date": "2026-12-04",
-      "time": "12:00",
-      "speaker": "Dhanya Lakshmi Narayanan",
-      "affiliation": "Hudson Institute of Medical Research",
-      "location": "Online",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/dhanya-lakshmi-narayanan-hudson-institute-of-medical-research/",
-      "online": true,
-      "scraped_at": "2026-12-02T16:35:30.389872Z"
-    },
     {
       "id": "d4d4b728f208",
       "institution": "WEHI",
@@ -45,7 +15,22 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/david-vincent-romero-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-02T16:35:30.700869Z"
+      "scraped_at": "2026-12-03T20:52:32.108453Z"
+    },
+    {
+      "id": "6c0c40fdc390",
+      "institution": "WEHI",
+      "institution_color": "#003087",
+      "title": "Eric Wenlong Li – Cancer division",
+      "date": "2026-12-08",
+      "time": "13:00",
+      "speaker": "Eric Wenlong Li",
+      "affiliation": "Cancer division",
+      "location": "Davis Auditorium",
+      "abstract": null,
+      "url": "https://www.wehi.edu.au/event/eric-wenlong-li-cancer-division/",
+      "online": true,
+      "scraped_at": "2026-12-03T20:52:33.046902Z"
     },
     {
       "id": "caf70045d7ef",
@@ -60,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-02T16:35:30.987248Z"
+      "scraped_at": "2026-12-03T20:52:33.338547Z"
     },
     {
       "id": "0149ccf90cd1",
@@ -75,7 +60,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-12-02T16:35:31.277734Z"
+      "scraped_at": "2026-12-03T20:52:34.064010Z"
     },
     {
       "id": "0a015a94250a",
@@ -90,7 +75,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-02T16:35:31.842645Z"
+      "scraped_at": "2026-12-03T20:52:34.332166Z"
     }
   ]
 }
