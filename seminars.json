@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:53:27.406100Z",
+  "generated_at": "2026-12-04T10:32:25.279228Z",
   "total": 5,
   "seminars": [
     {
@@ -15,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/david-vincent-romero-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-03T20:52:32.108453Z"
+      "scraped_at": "2026-12-04T10:31:31.287979Z"
     },
     {
       "id": "6c0c40fdc390",
@@ -30,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/eric-wenlong-li-cancer-division/",
       "online": true,
-      "scraped_at": "2026-12-03T20:52:33.046902Z"
+      "scraped_at": "2026-12-04T10:31:31.588581Z"
     },
     {
       "id": "caf70045d7ef",
@@ -45,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-03T20:52:33.338547Z"
+      "scraped_at": "2026-12-04T10:31:32.249031Z"
     },
     {
       "id": "0149ccf90cd1",
@@ -60,7 +60,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-12-03T20:52:34.064010Z"
+      "scraped_at": "2026-12-04T10:31:32.546978Z"
     },
     {
       "id": "0a015a94250a",
@@ -75,7 +75,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-03T20:52:34.332166Z"
+      "scraped_at": "2026-12-04T10:31:32.842976Z"
     }
   ]
 }
