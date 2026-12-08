@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-07T02:17:57.258697Z",
+  "generated_at": "2026-12-08T07:01:11.643327Z",
   "total": 4,
   "seminars": [
-    {
-      "id": "6c0c40fdc390",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Eric Wenlong Li – Cancer division",
-      "date": "2026-12-08",
-      "time": "13:00",
-      "speaker": "Eric Wenlong Li",
-      "affiliation": "Cancer division",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/eric-wenlong-li-cancer-division/",
-      "online": true,
-      "scraped_at": "2026-12-07T02:17:13.127350Z"
-    },
     {
       "id": "caf70045d7ef",
       "institution": "WEHI",
@@ -30,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
       "online": true,
-      "scraped_at": "2026-12-07T02:17:13.397835Z"
+      "scraped_at": "2026-12-08T07:00:23.712413Z"
     },
     {
       "id": "0149ccf90cd1",
@@ -45,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-12-07T02:17:13.999098Z"
+      "scraped_at": "2026-12-08T07:00:23.935382Z"
     },
     {
       "id": "0a015a94250a",
@@ -60,7 +45,22 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-07T02:17:14.249205Z"
+      "scraped_at": "2026-12-08T07:00:24.172930Z"
+    },
+    {
+      "id": "647325e4fa29",
+      "institution": "WEHI",
+      "institution_color": "#003087",
+      "title": "Professor Neil Brockdorff – University of Oxford",
+      "date": "2027-02-03",
+      "time": "13:00",
+      "speaker": "Professor Neil Brockdorff",
+      "affiliation": "University of Oxford",
+      "location": "Davis Auditorium",
+      "abstract": null,
+      "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
+      "online": true,
+      "scraped_at": "2026-12-08T07:00:24.398286Z"
     }
   ]
 }
