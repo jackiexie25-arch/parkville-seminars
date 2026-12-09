@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-08T07:01:11.643327Z",
-  "total": 4,
+  "generated_at": "2026-12-09T05:20:32.089890Z",
+  "total": 3,
   "seminars": [
-    {
-      "id": "caf70045d7ef",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Dr Simona Seizova – Immunity division",
-      "date": "2026-12-09",
-      "time": "13:00",
-      "speaker": "Dr Simona Seizova",
-      "affiliation": "Immunity division",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/dr-simona-seizova-immunity-division/",
-      "online": true,
-      "scraped_at": "2026-12-08T07:00:23.712413Z"
-    },
     {
       "id": "0149ccf90cd1",
       "institution": "WEHI",
@@ -30,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
       "online": true,
-      "scraped_at": "2026-12-08T07:00:23.935382Z"
+      "scraped_at": "2026-12-09T05:19:49.383253Z"
     },
     {
       "id": "0a015a94250a",
@@ -45,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-08T07:00:24.172930Z"
+      "scraped_at": "2026-12-09T05:19:49.671770Z"
     },
     {
       "id": "647325e4fa29",
@@ -60,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-08T07:00:24.398286Z"
+      "scraped_at": "2026-12-09T05:19:49.970666Z"
     }
   ]
 }
