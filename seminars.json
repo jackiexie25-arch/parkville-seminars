@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-09T05:20:32.089890Z",
-  "total": 3,
+  "generated_at": "2026-12-10T09:14:07.390295Z",
+  "total": 4,
   "seminars": [
-    {
-      "id": "0149ccf90cd1",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Special Seminar: ASI Visiting Speaker Prof Dusan Bogunovic",
-      "date": "2026-12-10",
-      "time": "11:00",
-      "speaker": null,
-      "affiliation": null,
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/special-seminar-asi-visiting-speaker-prof-dusan-bogunovic/",
-      "online": true,
-      "scraped_at": "2026-12-09T05:19:49.383253Z"
-    },
     {
       "id": "0a015a94250a",
       "institution": "WEHI",
@@ -30,7 +15,22 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
       "online": true,
-      "scraped_at": "2026-12-09T05:19:49.671770Z"
+      "scraped_at": "2026-12-10T09:13:08.873154Z"
+    },
+    {
+      "id": "9b2acd0d6d07",
+      "institution": "WEHI",
+      "institution_color": "#003087",
+      "title": "Elizabeth Murchison – University of Cambridge",
+      "date": "2026-12-15",
+      "time": "15:00",
+      "speaker": "Elizabeth Murchison",
+      "affiliation": "University of Cambridge",
+      "location": "Davis Auditorium",
+      "abstract": null,
+      "url": "https://www.wehi.edu.au/event/elizabeth-murchison-university-of-cambridge/",
+      "online": true,
+      "scraped_at": "2026-12-10T09:13:09.120565Z"
     },
     {
       "id": "647325e4fa29",
@@ -45,7 +45,22 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-09T05:19:49.970666Z"
+      "scraped_at": "2026-12-10T09:13:09.380516Z"
+    },
+    {
+      "id": "f85ae701ed11",
+      "institution": "WEHI",
+      "institution_color": "#003087",
+      "title": "Professor Tiannan Guo – Westlake University",
+      "date": "2027-02-17",
+      "time": "13:00",
+      "speaker": "Professor Tiannan Guo",
+      "affiliation": "Westlake University",
+      "location": "Davis Auditorium",
+      "abstract": null,
+      "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
+      "online": true,
+      "scraped_at": "2026-12-10T09:13:09.618192Z"
     }
   ]
 }
