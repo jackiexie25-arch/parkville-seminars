@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:14:07.390295Z",
-  "total": 4,
+  "generated_at": "2026-12-11T10:49:01.579981Z",
+  "total": 3,
   "seminars": [
-    {
-      "id": "0a015a94250a",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Professor Rick Drake – Medical University of South Carolina",
-      "date": "2026-12-11",
-      "time": "10:30",
-      "speaker": "Professor Rick Drake",
-      "affiliation": "Medical University of South Carolina",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/professor-rick-drake-medical-university-of-south-carolina/",
-      "online": true,
-      "scraped_at": "2026-12-10T09:13:08.873154Z"
-    },
     {
       "id": "9b2acd0d6d07",
       "institution": "WEHI",
@@ -30,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/elizabeth-murchison-university-of-cambridge/",
       "online": true,
-      "scraped_at": "2026-12-10T09:13:09.120565Z"
+      "scraped_at": "2026-12-11T10:47:44.973348Z"
     },
     {
       "id": "647325e4fa29",
@@ -45,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-10T09:13:09.380516Z"
+      "scraped_at": "2026-12-11T10:47:45.860252Z"
     },
     {
       "id": "f85ae701ed11",
@@ -60,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
       "online": true,
-      "scraped_at": "2026-12-10T09:13:09.618192Z"
+      "scraped_at": "2026-12-11T10:47:46.786211Z"
     }
   ]
 }
