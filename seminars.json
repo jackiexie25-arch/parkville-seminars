@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:55:13.857892Z",
+  "generated_at": "2026-12-13T09:01:24.845278Z",
   "total": 3,
   "seminars": [
     {
@@ -15,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/elizabeth-murchison-university-of-cambridge/",
       "online": true,
-      "scraped_at": "2026-12-12T10:53:39.193530Z"
+      "scraped_at": "2026-12-13T08:59:47.162837Z"
     },
     {
       "id": "647325e4fa29",
@@ -30,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-12T10:53:39.430255Z"
+      "scraped_at": "2026-12-13T08:59:47.382626Z"
     },
     {
       "id": "f85ae701ed11",
@@ -45,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
       "online": true,
-      "scraped_at": "2026-12-12T10:53:39.681734Z"
+      "scraped_at": "2026-12-13T08:59:47.616342Z"
     }
   ]
 }
