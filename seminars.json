@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-14T09:23:43.242959Z",
-  "total": 3,
+  "generated_at": "2026-12-15T15:18:26.983141Z",
+  "total": 2,
   "seminars": [
-    {
-      "id": "9b2acd0d6d07",
-      "institution": "WEHI",
-      "institution_color": "#003087",
-      "title": "Elizabeth Murchison – University of Cambridge",
-      "date": "2026-12-15",
-      "time": "15:00",
-      "speaker": "Elizabeth Murchison",
-      "affiliation": "University of Cambridge",
-      "location": "Davis Auditorium",
-      "abstract": null,
-      "url": "https://www.wehi.edu.au/event/elizabeth-murchison-university-of-cambridge/",
-      "online": true,
-      "scraped_at": "2026-12-14T09:22:37.063014Z"
-    },
     {
       "id": "647325e4fa29",
       "institution": "WEHI",
@@ -30,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-14T09:22:37.907363Z"
+      "scraped_at": "2026-12-15T15:17:00.686908Z"
     },
     {
       "id": "f85ae701ed11",
@@ -45,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
       "online": true,
-      "scraped_at": "2026-12-14T09:22:38.787305Z"
+      "scraped_at": "2026-12-15T15:17:00.914533Z"
     }
   ]
 }
