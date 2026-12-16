@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-15T15:18:26.983141Z",
-  "total": 2,
+  "generated_at": "2026-12-16T09:28:06.104094Z",
+  "total": 4,
   "seminars": [
+    {
+      "id": "7d96952344a2",
+      "institution": "Royal Melbourne Hospital",
+      "institution_color": "#0066CC",
+      "title": "Detours in place",
+      "date": "2026-12-16",
+      "time": null,
+      "speaker": null,
+      "affiliation": null,
+      "location": "Online",
+      "abstract": null,
+      "url": "https://www.thermh.org.au",
+      "online": true,
+      "scraped_at": "2026-12-16T09:27:57.426592Z"
+    },
+    {
+      "id": "232dab5cad45",
+      "institution": "Royal Melbourne Hospital",
+      "institution_color": "#0066CC",
+      "title": "News and events",
+      "date": "2026-12-16",
+      "time": null,
+      "speaker": null,
+      "affiliation": null,
+      "location": null,
+      "abstract": null,
+      "url": "https://www.thermh.org.au/news",
+      "online": false,
+      "scraped_at": "2026-12-16T09:27:57.637250Z"
+    },
     {
       "id": "647325e4fa29",
       "institution": "WEHI",
@@ -15,7 +45,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-15T15:17:00.686908Z"
+      "scraped_at": "2026-12-16T09:26:37.352348Z"
     },
     {
       "id": "f85ae701ed11",
@@ -30,7 +60,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
       "online": true,
-      "scraped_at": "2026-12-15T15:17:00.914533Z"
+      "scraped_at": "2026-12-16T09:26:37.590717Z"
     }
   ]
 }
