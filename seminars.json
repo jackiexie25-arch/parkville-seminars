@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:46:01.926429Z",
+  "generated_at": "2026-12-21T00:15:33.495648Z",
   "total": 2,
   "seminars": [
     {
@@ -15,7 +15,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-neil-brockdorff-university-of-oxford/",
       "online": true,
-      "scraped_at": "2026-12-19T23:44:28.818066Z"
+      "scraped_at": "2026-12-21T00:13:55.785055Z"
     },
     {
       "id": "f85ae701ed11",
@@ -30,7 +30,7 @@
       "abstract": null,
       "url": "https://www.wehi.edu.au/event/professor-tiannan-guo-westlake-university/",
       "online": true,
-      "scraped_at": "2026-12-19T23:44:29.123470Z"
+      "scraped_at": "2026-12-21T00:13:56.004158Z"
     }
   ]
 }

@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-19T23:46:01.926913Z",
+  "generated_at": "2026-12-21T00:15:33.496133Z",
   "scrapers": {
     "wehi": {
       "name": "WEHI",
       "status": "ok",
       "count": 2,
-      "duration_s": 2.2,
-      "last_run": "2026-12-19T23:44:29.123674Z"
+      "duration_s": 1.7,
+      "last_run": "2026-12-21T00:13:56.004345Z"
     },
     "doherty": {
       "name": "Doherty Institute",
       "status": "ok",
       "count": 26,
-      "duration_s": 8.4,
-      "last_run": "2026-12-19T23:44:37.510933Z"
+      "duration_s": 7.1,
+      "last_run": "2026-12-21T00:14:03.059821Z"
     },
     "peter_mac": {
       "name": "Peter MacCallum",
       "status": "empty",
       "count": 0,
-      "duration_s": 0.6,
-      "last_run": "2026-12-19T23:44:38.070284Z"
+      "duration_s": 0.3,
+      "last_run": "2026-12-21T00:14:03.350437Z"
     },
     "mcri": {
       "name": "MCRI",
       "status": "empty",
       "count": 0,
-      "duration_s": 30.9,
-      "last_run": "2026-12-19T23:45:08.952283Z"
+      "duration_s": 31.0,
+      "last_run": "2026-12-21T00:14:34.366377Z"
     },
     "florey": {
       "name": "Florey Institute",
       "status": "empty",
       "count": 0,
-      "duration_s": 3.1,
-      "last_run": "2026-12-19T23:45:12.005306Z"
+      "duration_s": 2.2,
+      "last_run": "2026-12-21T00:14:36.590127Z"
     },
     "bio21": {
       "name": "Bio21 Institute",
       "status": "empty",
       "count": 0,
-      "duration_s": 4.0,
-      "last_run": "2026-12-19T23:45:15.987699Z"
+      "duration_s": 2.3,
+      "last_run": "2026-12-21T00:14:38.865592Z"
     },
     "orygen": {
       "name": "Orygen",
       "status": "empty",
       "count": 0,
-      "duration_s": 30.6,
-      "last_run": "2026-12-19T23:45:46.585231Z"
+      "duration_s": 30.5,
+      "last_run": "2026-12-21T00:15:09.363741Z"
     },
     "melbourne_bioinformatics": {
       "name": "Melbourne Bioinformatics",
       "status": "ok",
       "count": 1,
-      "duration_s": 4.1,
-      "last_run": "2026-12-19T23:45:50.734130Z"
+      "duration_s": 4.3,
+      "last_run": "2026-12-21T00:15:13.648376Z"
     },
     "melbourne_brain_centre": {
       "name": "Melbourne Brain Centre",
       "status": "empty",
       "count": 0,
-      "duration_s": 1.8,
-      "last_run": "2026-12-19T23:45:52.545160Z"
+      "duration_s": 3.3,
+      "last_run": "2026-12-21T00:15:16.979271Z"
     },
     "rmh": {
       "name": "Royal Melbourne Hospital",
       "status": "ok",
       "count": 2,
-      "duration_s": 0.9,
-      "last_run": "2026-12-19T23:45:53.423572Z"
+      "duration_s": 7.9,
+      "last_run": "2026-12-21T00:15:24.880059Z"
     },
     "cera": {
       "name": "CERA",
       "status": "empty",
       "count": 0,
-      "duration_s": 8.0,
-      "last_run": "2026-12-19T23:46:01.471511Z"
+      "duration_s": 8.2,
+      "last_run": "2026-12-21T00:15:33.119176Z"
     },
     "bionics": {
       "name": "Bionics Institute",
       "status": "empty",
       "count": 0,
-      "duration_s": 0.5,
-      "last_run": "2026-12-19T23:46:01.926091Z"
+      "duration_s": 0.4,
+      "last_run": "2026-12-21T00:15:33.495404Z"
     }
   }
 }
